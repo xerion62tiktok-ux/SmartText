@@ -1,5 +1,5 @@
 
-import re
+ import re
 
 def analyser_texte(texte):
     mots = re.findall(r"\b[\w'-]+\b", texte)
